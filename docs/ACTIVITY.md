@@ -118,3 +118,4 @@ Light touch updates so the public demo stays marked current.
 - 2026-12-25 - Daily activity stamp (Command Center demo).
 - 2026-12-26 - Daily activity stamp (Command Center demo).
 - 2026-12-27 - Daily activity stamp (Command Center demo).
+- 2027-01-01 - Daily activity stamp (Command Center demo).
